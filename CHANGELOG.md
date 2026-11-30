@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.4 - 2026-11-30
+
+### Changed
+- General cleanup.
+
 ## 1.2.3 - 2022-04-04
 
 ### Fixed
