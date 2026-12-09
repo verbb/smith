@@ -39,5 +39,8 @@
         "handle": "smith",
         "changelogUrl": "https://raw.githubusercontent.com/verbb/smith/craft-5/CHANGELOG.md",
         "class": "verbb\\smith\\Smith"
+    },
+    "config": {
+        "sort-packages": true
     }
 }
