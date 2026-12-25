@@ -1,16 +1,20 @@
 # Usage
-Smith adds these functions to the settings 'cog' icon, in the top-right of each matrix block.
+Smith adds these functions to the actions menu (the ellipsis button) in the top-right of each Matrix block.
+
+:::tip
+Craft 5.7 and later include their own copy, paste and duplicate actions for Matrix fields, so Smith does nothing on those versions and you can uninstall it.
+:::
 
 ![Smith actions in a Matrix block menu](../../screenshots/smith-matrix-actions.png)
 
 ### Clone
-To clone a block, select `Clone` in the settings menu for a block. This adds a new block straight after that one, with the content duplicated. To clone several blocks together, select them using the checkboxes in the top-left of each block (next to the title), then select `Clone` in the settings menu for any of the selected blocks.
+To clone a block, select `Clone` in the actions menu for a block. This adds a new block straight after that one, with the content duplicated. To clone several blocks together, select them using the checkbox beside the actions menu in the top-right of each block, then select `Clone` in the actions menu for any of the selected blocks.
 
 ### Copy
-To copy a block, select `Copy` in the settings menu for a block. You can also select multiple blocks to be copied using the checkboxes in the top-left of any block (next to the title). This will save blocks to local storage, for pasting later.
+To copy a block, select `Copy` in the actions menu for a block. You can also select multiple blocks to be copied using the checkbox beside the actions menu in the top-right of each block. Smith remembers which blocks you copied in your browser's local storage, for pasting later. Their content is read when you paste, so keep the original blocks until you've pasted them.
 
 ### Paste
-To paste a single block, or multiple blocks, select `Paste` in the settings menu for a block. This pastes all copied blocks straight after that block.
+To paste a single block, or multiple blocks, select `Paste` in the actions menu for a block. This pastes all copied blocks straight after that block.
 
 You can only paste from blocks that were copied from the same Matrix field. However, this will work across entries and sections. You cannot copy blocks from one matrix field to another (the blocks will most likely be different).
 
