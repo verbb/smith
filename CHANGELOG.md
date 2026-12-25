@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+- Fixed **Paste** staying disabled in other Matrix blocks’ menus after copying a block, until the page was reloaded.
+
 ## 3.1.5 - 2026-11-29
 
 ### Fixed

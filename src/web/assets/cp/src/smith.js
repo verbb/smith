@@ -109,6 +109,9 @@ Craft.Smith.Menu = Garnish.Base.extend({
         // Perform some checks
         this.checkPaste();
 
+        // Blocks can be copied from another block's menu or another tab, so check again each time this menu opens
+        this.blockInstance.actionDisclosure.on('show', $.proxy(this, 'checkPaste'));
+
         // Prevent double-binding
         this.$matrixBlock.data('renderedSmith', true);
     },
