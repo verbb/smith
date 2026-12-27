@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Changed
+- Updated the frontend build toolchain to Vite 8.3.8.
+
 ### Fixed
 - Fixed **Paste** staying disabled in other Matrix blocks’ menus after copying a block, until the page was reloaded.
 
